@@ -67,7 +67,7 @@ const Hero = ({ darkMode }) => {
         <div
           className="container mx-auto flex 
         px-4 sm:px-8 lg:px-14 py-12 lg:py-14 flex-col 
-        lg:flex-row items-center justify-between lg:mt-14 mt-14"
+        lg:flex-row items-center justify-center gap-12 lg:mt-14 mt-14"
         >
           <div
             className="lg:w-1/2 w-full flex flex-col items-center 

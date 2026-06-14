@@ -14,7 +14,7 @@ const About = ({ darkMode }) => {
         <figure
           data-aos="fade-up"
           data-aos-delay="300"
-          className="flex flex-wrap justify-center gap-4 relative
+          className="flex flex-wrap justify-center lg:justify-start gap-4 relative
       order-2 lg:order-1"
         >
           <div className="relative w-75 h-75 lg:w-96 lg:h-96">
@@ -55,7 +55,7 @@ const About = ({ darkMode }) => {
           </header>
           <p
             className={`text-sm sm:text-base lg:text-lg
-           xl:text-xl mb-6 sm:mb-8 leading-relaxed
+           xl:text-xl mb-6 sm:mb-8 leading-relaxed lg:justify-end
            bg-linear-to-r from-orange-900/10 to-orange-900/5
            p-4 sm:p-6 rounded-xl sm:rounded-2xl backdrop-blur-sm
            ${darkMode ? "text-gray-300" : "text-gray-700"}`}
